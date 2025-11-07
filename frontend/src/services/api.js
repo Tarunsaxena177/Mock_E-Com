@@ -1,4 +1,4 @@
-const API = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+const API = process.env.REACT_APP_API_URL || 'https://mock-e-com-uoe7.onrender.com';
 
 export async function fetchProducts(source) {
   const url = source === 'fakestore' ? `${API}/api/products?source=fakestore` : `${API}/api/products`;
