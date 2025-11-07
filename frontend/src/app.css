@@ -1,0 +1,101 @@
+/* Navbar */
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e6e6e6;
+  height: 58px;          /* ↓ Reduced height */
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 18px;       /* tighter spacing */
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo a {
+  font-size: 1.25rem;    /* smaller & clean */
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+/* Premium accent color */
+.logo span {
+  color: #0ea5a4;        /* Elegant Purple tone */
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.95rem;
+  transition: 0.25s ease;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #5a3bf0;
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 22px;
+  height: 2px;
+  background: #111;
+  transition: 0.3s;
+}
+
+/* When opened */
+.menu-toggle.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-toggle.open span:nth-child(2) { opacity: 0; }
+.menu-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+/* Mobile Nav */
+@media (max-width: 768px) {
+  .menu-toggle { display: flex; }
+
+  .nav-links {
+    position: absolute;
+    top: 58px;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #fff;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: 0.3s;
+  }
+
+  .nav-links.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+}

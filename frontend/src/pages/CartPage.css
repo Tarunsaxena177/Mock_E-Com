@@ -1,0 +1,145 @@
+.cart-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.2rem;
+}
+
+.cart-title {
+  text-align: center;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.empty {
+  text-align: center;
+  color: #64748b;
+  font-size: 1.2rem;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease;
+}
+
+.cart-item:hover {
+  transform: translateY(-4px);
+}
+
+.cart-img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-right: 1rem;
+  background: #f1f5f9;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.cart-price {
+  margin: 0.3rem 0;
+  color: #0ea5a4;
+  font-weight: 600;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.qty-box input {
+  width: 60px;
+  padding: 4px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.cart-actions {
+  text-align: right;
+}
+
+.line-total {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.remove-btn {
+  background: #ef4444;
+  padding: 6px 12px;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #dc2626;
+}
+
+/* Summary Panel */
+.cart-summary {
+  margin-top: 2rem;
+  padding: 1.4rem;
+  background: #ffffff;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.checkout-btn {
+  background: #0ea5a4;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 1rem;
+  transition: 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background: #0c8a8a;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .cart-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cart-img {
+    margin-bottom: 1rem;
+  }
+
+  .cart-actions {
+    margin-top: 0.6rem;
+  }
+}
